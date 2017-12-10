@@ -173,7 +173,7 @@ Figure 2: Parking Management Use Case
 ![](https://i.hizliresim.com/4GN810.png)
 
 **Brief Description:**
-In Parking Management diagram(Figure 1) explains the basic operations which is related to entering system of driver and sensor system.
+In Parking Management diagram(Figure 2) explains the basic operations which is related to entering system of driver and sensor system.
 Initial Step by Step Description:
 1. The driver will start to park the car and switch on the system.  It is ensured that we do not park in this way easily.  The rate of damage to the vehicle is reduced by switching on the system.  The possibility of harming other people decreases with the system.
 2. In order to park the car comfortably and conveniently, the system warns of  ‘’ dıt dıt ‘’.  With this warning, it will be easier to park the car for beginners.  This system also saves fuel, time and labor, as well as to eliminate the risk of vehicle crashing.
@@ -190,7 +190,7 @@ Figure 3: Active Park System Use Case
 ![](https://i.hizliresim.com/jQdjXG.png)
 
 **Brief Description:**
-Figure 2 is a active park system use case diagram. In this use case diagram, when the driver begins to park the car, the system switches on and starts warning the first obstacle, after the driver has finished parking the car, the system is disabled.
+Figure 3 is a active park system use case diagram. In this use case diagram, when the driver begins to park the car, the system switches on and starts warning the first obstacle, after the driver has finished parking the car, the system is disabled.
 # 3.3 Software System Attributes
 ## 3.3.1 Reliability 
 *  Disabled by the driver is noticed and gives warning.
