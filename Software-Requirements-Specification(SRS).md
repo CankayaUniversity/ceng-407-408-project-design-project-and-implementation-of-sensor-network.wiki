@@ -187,7 +187,7 @@ Use case:
 * disable system
 
 Figure 3: Active Park System Use Case
-![](https://i.hizliresim.com/vJ3Rj6.png)
+![](https://i.hizliresim.com/jQdjXG.png)
 
 **Brief Description:**
 Figure 2 is a active park system use case diagram. In this use case diagram, when the driver begins to park the car, the system switches on and starts warning the first obstacle, after the driver has finished parking the car, the system is disabled.
