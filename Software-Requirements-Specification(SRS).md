@@ -170,7 +170,7 @@ Use case:
 * Parking is over  and the system is disabled
 
 Figure 2: Parking Management Use Case
-![](https://i.hizliresim.com/1GRk3G.png)
+![](https://i.hizliresim.com/4GN810.png)
 
 **Brief Description:**
 In Parking Management diagram(Figure 1) explains the basic operations which is related to entering system of driver and sensor system.
@@ -187,7 +187,7 @@ Use case:
 * disable system
 
 Figure 3: Active Park System Use Case
-![](https://i.hizliresim.com/1GRkbG.png)
+![](https://i.hizliresim.com/jQdjXG.png)
 
 **Brief Description:**
 Figure 2 is a active park system use case diagram. In this use case diagram, when the driver begins to park the car, the system switches on and starts warning the first obstacle, after the driver has finished parking the car, the system is disabled.
